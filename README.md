@@ -1,5 +1,7 @@
 *This project has been created as part of the 42 curriculum by jmetayer, opapouts and malaimo*
 
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=Habanero2500_ft_irc-42&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Habanero2500_ft_irc-42)
+
 # ft_irc-42
 Development of an IRC server to understand standardized protocols used by internet. 
 
